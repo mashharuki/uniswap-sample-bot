@@ -1,0 +1,10 @@
+@base_url = http://localhost:3000
+@application_type = application/json
+
+### Root
+GET {{base_url}}/ 
+accept: {{application_type}}
+
+### Health Check
+GET {{base_url}}/health
+accept: {{application_type}}
